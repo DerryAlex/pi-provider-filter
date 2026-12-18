@@ -1,0 +1,48 @@
+{
+	"name": "@derryalex/pi-provider-filter",
+	"version": "0.1.0",
+	"description": "Pi extension for ordered provider/model allow and block rules, with glob/regex patterns and a slash command",
+	"keywords": [
+		"pi-package",
+		"pi-extension",
+		"pi-provider",
+		"provider",
+		"model",
+		"filter",
+		"allowlist",
+		"blocklist"
+	],
+	"homepage": "https://github.com/DerryAlex/pi-provider-filter#readme",
+	"bugs": {
+		"url": "https://github.com/DerryAlex/pi-provider-filter/issues"
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/DerryAlex/pi-provider-filter.git"
+	},
+	"license": "MIT",
+	"author": "Buji Xu",
+	"type": "module",
+	"main": "./index.ts",
+	"types": "./index.ts",
+	"files": [
+		"index.ts",
+		"config.ts",
+		"filter.ts",
+		"patch.ts",
+		"README.md",
+		"README.zh.md",
+		"LICENSE"
+	],
+	"pi": {
+		"extensions": [
+			"./index.ts"
+		]
+	},
+	"peerDependencies": {
+		"@earendil-works/pi-coding-agent": "*"
+	},
+	"publishConfig": {
+		"access": "public"
+	}
+}
